@@ -48,29 +48,6 @@ export function makeAlbumStoragePath(albumId: string, photoId: string, filename:
   return `${albumId}/${photoId}.${ext}`
 }
 
-// album_diary テーブル
-export interface DiaryRow {
-  id: string
-  album_id: string
-  user_id: string
-  title?: string
-  body: string
-  entry_date?: string
-  photo_ids?: string[]
-  created_at: string
-  updated_at: string
-}
-
-// album_diary_attachments テーブル
-export interface DiaryAttachmentRow {
-  id: string
-  diary_id: string
-  album_id: string
-  user_id: string
-  storage_path: string
-  created_at: string
-}
-
 // album_messages テーブル
 export interface MessageRow {
   id: string
